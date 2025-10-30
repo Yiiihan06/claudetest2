@@ -1,0 +1,7 @@
+# Content Generator Requirements
+# No external dependencies required for core functionality
+# Python 3.7+ standard library only
+
+# Optional: Testing dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
